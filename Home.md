@@ -21,6 +21,6 @@
 <p> Para utilizarmos o motor shield e o gps shield são necessárias as seguintes bibliotecas: AFMotor (https://github.com/adafruit/Adafruit-Motor-Shield-library/zipball/master) e TinyGPS (arduiniana.org/libraries/tinygps/). Após o download, importe as bibliotecas para a IDE do Arduino.
 
 ##Aplicação em Java
-<p> Como dito anteriormente o intuito da aplicação em Java é desenvolver uma interface que possa comunicar-se com o Rover. Nela é possível definir uma rota que deverá ser percorrida pelo Rover.
+<p> Como dito anteriormente o intuito da aplicação em Java é desenvolver uma interface que possa comunicar-se com o Rover. Nela é possível definir uma rota que deverá ser percorrida pelo Rover, isso é feito por meio de botões que informam a direção.
 
 
